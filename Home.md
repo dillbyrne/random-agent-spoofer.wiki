@@ -39,5 +39,7 @@ It has a range of privacy enhancing features.
 *     Options to send spoofed headers including via, x-forwarded-for and if-none-match.
 
 ## Information
+
 [Latest Stable Version](https://addons.mozilla.org/en-US/firefox/addon/random-agent-spoofer/)
+
 [User Manual](https://github.com/dillbyrne/random-agent-spoofer/wiki/User-Manual)
