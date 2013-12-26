@@ -6,7 +6,7 @@ It has a range of privacy enhancing features.
 
 ## Features
 
-* Allows the user to choose a random user agent (From all user agents or desktop only)
+*     Allows the user to choose a random user agent (From all user agents or desktop only)
 
 *     Allows users to specify the interval at which the random agent changes. The interval can also be random, a specific time period or per session if not set
 
@@ -40,3 +40,4 @@ It has a range of privacy enhancing features.
 
 ## Information
 [Latest Stable Version](https://addons.mozilla.org/en-US/firefox/addon/random-agent-spoofer/)
+[User Manual](https://github.com/dillbyrne/random-agent-spoofer/wiki/User-Manual)
