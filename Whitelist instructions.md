@@ -41,12 +41,20 @@ So far it has the following options. The options listed are the names to use in 
 
 ## Examples
 
+in the example below the whitelisted profile will be used for all URLs in the whitelist as it always is.
+
+* On youtube.com - Canvas support will be permitted (if it is blocked)
+* On site.example.com/index.php - The If-None-Match header will not be sent (if it is set to send otherwise)
+* On site.co.uk - The Referer header will be allowed (if it set otherwise). The X-Forwarded-For header will not be sent and the Via header will not be sent (if they are set to send otherwise) 
+The referer header will be allowed, The
+
 ```
 {
     "whitelist": [
-        {"url": "mail.google.com"}, // use the whitelist profile on mail.google.com
-        {"url": "youtube.com","canvas": true}  //use the whitelist profile and allow canvas support on youtube.com
+        {"url": "mail.google.com"}, 
+        {"url": "youtube.com","canvas": true},
+        {"url": "site.example.com/index.php","ifnonematch": true} 
+        {"url": "site.co.uk","referer": true,"windowName":true,"xff":true,"via":true} 
     ]
 }
-
 ```
