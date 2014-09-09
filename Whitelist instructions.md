@@ -48,11 +48,11 @@ A whitelist entry must contain a url. The URL can be a subdomain like mail.googl
 
 ## URL options 
 
-In addition to specifying urls in the whitelist. Options can be added to each entry to customize how it handles certain headers and javascript options. These options will not work without a specified url in the form of 
+In addition to specifying urls in the whitelist. Options can be added to each entry to customize how it handles certain headers and javascript options. These options will not work without a specified url for the site in question. The options take the form of
 
 `"optionname":true` 
 
-you do not need to specify false if you do not want the option whitelisted.
+you do not need to specify false if you do not want the option whitelisted for the site.
 
 So far it has the following options. The options listed are the names to use in the whitelist 
 
