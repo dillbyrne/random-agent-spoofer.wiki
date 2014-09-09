@@ -59,7 +59,6 @@ So far it has the following options. The options listed are the names to use in 
 * `referer` - It will send the referer header to the site if you have referers otherwise blocked
 * `xff` - It will not send the  X-Forwarded-For header if you have set to send it otherwise
 * `via` - It will not send the Via header if you have set to send it otherwise
-* `authorization` - It will allow sending of the authorization header if you have set to not send it otherwise
 * `ifnonematch` - It will not send the If-None-Match header if you have set it to not send it otherwise
 
 ### Javascript Options
