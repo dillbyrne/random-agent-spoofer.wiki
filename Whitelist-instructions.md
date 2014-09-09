@@ -29,15 +29,15 @@ you do not need to specify false if you do not want the option whitelisted.
 So far it has the following options. The options listed are the names to use in the whitelist 
 
 ### Header Options
-* referer - It will send the referer header to the site if you have referers otherwise blocked
-* xff - It will not send X-Forwarded-For header if you have set to send otherwise
-* via - It will not send Via header if you have set to send otherwise
-* authorization - It will send the authorization header if you have set to send otherwise
-* ifnonematch - It will not send the If-None-Match header if you have set it to send otherwise
+* `referer` - It will send the referer header to the site if you have referers otherwise blocked
+* `xff` - It will not send the  X-Forwarded-For header if you have set to send it otherwise
+* `via` - It will not send the Via header if you have set to send it otherwise
+* `authorization` - It will allow sending of the authorization header if you have set to not send it otherwise
+* `ifnonematch` - It will not send the If-None-Match header if you have set it to not send it otherwise
 
 ### Javascript Options
-* windowName - It will not disable window.name support if you have it set otherwise
-* canvas - It will allow canvas support if you have it disabled otherwise.
+* `windowName` - It will disable window.name protection on the site if you have it set otherwise
+* `canvas` - It will allow canvas support if you have it disabled otherwise.
 
 ## Examples
 
