@@ -4,6 +4,8 @@ The whitelist currently uses a JSON format that is validated in realtime. A gree
 ## Whitelist Caveats
 There are a few caveats to using the whitelist functionality in RAS. 
 
+The whitelist must contain a whitelist parent object. See 
+
 **The whitelist is supposed to be used for problematic sites**. While I have tested it with a couple of hundered entries. It is not recommended to use lots of entries as it will slow down page load times simply due to all the checking that has to be done to make it work. This should not be a problem as most users should not have _that_ many problematic sites and if they do perhaps RAS is not the tool for them. I say this because when a site is whitelisted it will use the specified whitelisted profile and will therefore not benefit from the regular profile changes.
 
 The whitelisted profile can be configured by user, but it is shared for all whitelisted sites to ensure a compatible fallback. **I will not be making an option to specify a profile per site**
@@ -33,3 +35,14 @@ So far it has the following options. The options listed are the names to use in 
 * windowName - It will not disable window.name support if you have it set otherwise
 * canvas - It will allow canvas support if you have it disabled otherwise.
 
+## Examples
+
+```
+{
+    "whitelist": [
+        {"url": "mail.google.com"}, // use the whitelist profile on mail.google.com
+        {"url": "youtube.com","canvas": true}  //use the whitelist profile and allow canvas support on youtube.com
+    ]
+}
+
+```
