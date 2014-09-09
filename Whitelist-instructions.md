@@ -72,8 +72,7 @@ in the example below the whitelisted profile will be used for all URLs in the wh
 
 * On youtube.com - Canvas support will be permitted (if it is blocked)
 * On site.example.com/index.php - The If-None-Match header will not be sent (if it is set to send otherwise)
-* On site.co.uk - The Referer header will be allowed (if it set otherwise). The X-Forwarded-For header will not be sent and the Via header will not be sent (if they are set to send otherwise) 
-The referer header will be allowed, The window.name protection will not be added to this page
+* On site.co.uk - The Referer header will be allowed (if it set otherwise). The X-Forwarded-For header will not be sent and the Via header will not be sent (if they are set to send otherwise), The window.name protection will not be injected into the site.
 
 ```
 {
