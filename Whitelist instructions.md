@@ -65,7 +65,8 @@ So far it has the following options. The options listed are the names to use in 
 ### Javascript Options
 * `windowName` - It will disable window.name protection on the site if you have it set otherwise
 * `canvas` - It will allow canvas support if you have it disabled otherwise.
-
+* `screen` - It will not spoof the screen and window dimensions if set
+* `date` - It will not spoof the date and timezone offsets if set (Note Date spoofing still needs to be implemented)
 ## Examples
 
 in the example below the whitelisted profile will be used for all URLs in the whitelist as it always is.
