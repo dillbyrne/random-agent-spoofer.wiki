@@ -39,6 +39,7 @@ the profile options are
 * Accept Encoding Header
 * Accept Language Header
 
+When support for this feature becomes available it will use the latest windows version of firefox for the default values of the whitelisted profile which can then be changed by the user.
 
 ## Adding URLs
 
