@@ -23,6 +23,7 @@ The whitelisted profile can be configured by user, but it is shared for all whit
 ## Whitelist Profile
 
 The user can specify a whitelist using a dropdown item on the whitelist tab.
+
 ![Whitelist profile input](https://cloud.githubusercontent.com/assets/2903711/3861820/8c1dee5c-1f33-11e4-9fa7-08d814b6dedd.png)
 
 the profile options are 
