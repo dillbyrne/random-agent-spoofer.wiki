@@ -27,6 +27,19 @@ The user can specify a whitelist using a dropdown item on the whitelist tab.
 
 the profile options are 
 
+* UserAgent
+* AppCodeName
+* AppName
+* Appversion
+* Platform
+* Vendor
+* VendorSub
+* OsCpu
+* Accept Defaults Header
+* Accept Encoding Header
+* Accept Language Header
+
+
 ## Adding URLs
 
 A whitelist entry must contain a url. The URL can be a subdomain like mail.google.com or a base domain like google.com or a full URL google.com/only_match_this_exact_url. You don't need to include www or http(s) in the whitelist url. RAS will check if the whitelist URL string is in the whitelist. For best results and protections by RAS specify only what you need.
