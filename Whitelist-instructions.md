@@ -1,3 +1,9 @@
+## Enabling the Whitelist
+Since the whitelist will add to page load times. (times can vary depending on the size of the list). An option is provided for user to disable the whitelist so that the checks can be skipped and page load time is not affected.
+
+The whitelist is disabled by default and the user must explicitly enable it using a checkbox on the whitelist tab. 
+
+
 ## Whitelist Validation
 
 The whitelist currently uses a JSON format that is validated in realtime. A green border means the json is valid and has been loaded into the addon. A red border means the json is invalid and the last known valid configuration will be used for requests. Note that if an invalid entry was entered and the panel was hidden ( if the user clicked outside the addon) then when the whitelist panel is presented again it will show the last valid state to the user.
@@ -13,6 +19,13 @@ The whitelist must contain a whitelist parent object. See [examples](https://git
 **The whitelist is supposed to be used for problematic sites**. While I have tested it with a couple of hundered entries. It is not recommended to use lots of entries as it will slow down page load times simply due to all the checking that has to be done to make it work as intended. This should not be a problem as most users should not have _that_ many problematic sites and if they do perhaps RAS is not the tool for them. I say this because when a site is whitelisted it will use the specified whitelisted profile and will therefore not benefit from the regular profile changes.
 
 The whitelisted profile can be configured by user, but it is shared for all whitelisted sites to ensure a compatible fallback. **I will not be making an option to specify a profile per site**
+
+## Whitelist Profile
+
+The user can specify a whitelist using a dropdown item on the whitelist tab.
+![Whitelist profile input](https://cloud.githubusercontent.com/assets/2903711/3861820/8c1dee5c-1f33-11e4-9fa7-08d814b6dedd.png)
+
+the profile options are 
 
 ## Adding URLs
 
