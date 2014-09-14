@@ -10,3 +10,4 @@
 
 [Installation Instructions](https://github.com/dillbyrne/random-agent-spoofer/wiki/Installation-instructions) Instructions on various methods of installation and how to build RAS from source.
 
+[Whitelist Usage](https://github.com/dillbyrne/random-agent-spoofer/wiki/Whitelist-Usage) How to use the whitelist feature and the options available for whitelisting
