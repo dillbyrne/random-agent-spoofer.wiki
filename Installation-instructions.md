@@ -2,7 +2,7 @@
 
 There are 3 ways to get and install the addon.
 
-1. Install a limited version from the [Mozilla Addons site](https://addons.mozilla.org/en-US/firefox/addon/random-agent-spoofer/)
+1. Install a limited version from the [Mozilla Addons site](https://addons.mozilla.org/en-US/firefox/addon/random-agent-spoofer/) . It is limited in order to comply with AMO policy.
 
 2. Install the latest full version [released on github](https://github.com/dillbyrne/random-agent-spoofer/releases/latest) click the random-agent-spoofer.xpi button
 
