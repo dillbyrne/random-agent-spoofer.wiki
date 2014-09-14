@@ -2,7 +2,7 @@
 
 ## Information
 
-[Installation Instructions](https://github.com/dillbyrne/random-agent-spoofer/wiki/Installation-instructions) Instructions on various methods of installation and how to build RAS from source.
+[Installation Instructions](https://github.com/dillbyrne/random-agent-spoofer/wiki/Installation-instructions) Instructions on various methods of obtaining and installing RAS, including how to build it from source.
 
 [User Manual](https://github.com/dillbyrne/random-agent-spoofer/wiki/User-Manual) How to use RAS and an explanation of the options available
 
