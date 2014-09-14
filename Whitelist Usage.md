@@ -22,6 +22,8 @@ The whitelisted profile can be configured by user, but it is shared for all whit
 
 ## Whitelist Profile
 
+The whitelist browser profile will be used for all URLs in the whitelist instead of the currently spoofed profile.
+
 The user can specify a whitelist using a dropdown item on the whitelist tab.
 
 ![Whitelist profile input](https://cloud.githubusercontent.com/assets/2903711/3861820/8c1dee5c-1f33-11e4-9fa7-08d814b6dedd.png)
@@ -70,7 +72,7 @@ So far it has the following options. The options listed are the names to use in 
 
 ## Examples
 
-in the example below the whitelisted profile will be used for all URLs in the whitelist as it always is.
+In addition to the whitelist browser profile being used for the sites below the following options will be applied  
 
 * On youtube.com - Canvas support will be permitted (if it is blocked)
 * On site.example.com/index.php - The If-None-Match header will not be sent (if it is set to send otherwise)
