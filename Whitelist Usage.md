@@ -14,7 +14,7 @@ The whitelist currently uses a JSON format that is validated in realtime. A gree
 
 There are a few caveats to using the whitelist functionality in RAS. 
 
-The whitelist must contain a whitelist parent object. See [examples](https://github.com/dillbyrne/random-agent-spoofer/wiki/Whitelist-instructions#examples)
+The whitelist must contain a whitelist parent object. See [examples](https://github.com/dillbyrne/random-agent-spoofer/wiki/Whitelist-Usage#examples)
 
 **The whitelist is supposed to be used for problematic sites**. While I have tested it with a couple of hundered entries. It is not recommended to use lots of entries as it will slow down page load times simply due to all the checking that has to be done to make it work as intended. This should not be a problem as most users should not have _that_ many problematic sites and if they do perhaps RAS is not the tool for them. I say this because when a site is whitelisted it will use the specified whitelisted profile and will therefore not benefit from the regular profile changes.
 
