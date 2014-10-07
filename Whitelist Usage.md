@@ -8,7 +8,7 @@ The whitelist is disabled by default and the user must explicitly enable it usin
 
 The whitelist currently uses a JSON format that is validated in realtime. A green border means the json is valid and has been loaded into the addon. A red border means the json is invalid and the last known valid configuration will be used for requests. Note that if an invalid entry was entered and the panel was hidden ( if the user clicked outside the addon) then when the whitelist panel is presented again it will show the last valid state to the user.
 
-![Example whitelist validation](https://cloud.githubusercontent.com/assets/2903711/3861811/875063a0-1f33-11e4-9d7f-d1e8b9fbbfa6.png)
+![Example whitelist validation](https://cloud.githubusercontent.com/assets/2903711/4543487/bf8f7fd6-4e2b-11e4-92fe-fab6cd24d3fa.png)
 
 ## Whitelist Caveats
 
@@ -25,8 +25,9 @@ The whitelisted profile can be configured by user, but it is shared for all whit
 The whitelist browser profile will be used for all URLs in the whitelist instead of the currently spoofed profile.
 
 The user can specify a whitelist using a dropdown item on the whitelist tab.
+![Whitelist profile 1](https://cloud.githubusercontent.com/assets/2903711/4543488/bfa797f6-4e2b-11e4-9b52-4c025bea6f70.png)
 
-![Whitelist profile input](https://cloud.githubusercontent.com/assets/2903711/3861820/8c1dee5c-1f33-11e4-9fa7-08d814b6dedd.png)
+![whitelist profile 2](https://cloud.githubusercontent.com/assets/2903711/4543490/bff0b300-4e2b-11e4-8ed0-09b20b321280.png)
 
 the profile options are 
 
