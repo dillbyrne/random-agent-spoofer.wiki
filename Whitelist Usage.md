@@ -10,15 +10,11 @@ The whitelist currently uses a JSON format that is validated in realtime. A gree
 
 ![Example whitelist validation](https://cloud.githubusercontent.com/assets/2903711/4543487/bf8f7fd6-4e2b-11e4-92fe-fab6cd24d3fa.png)
 
-## Whitelist Caveats
-
-There are a few caveats to using the whitelist functionality in RAS. 
-
-The whitelist must contain a whitelist parent object. See [examples](https://github.com/dillbyrne/random-agent-spoofer/wiki/Whitelist-Usage#examples)
+### Note
 
 **The whitelist is supposed to be used for problematic sites**. While I have tested it with a couple of hundered entries. It is not recommended to use lots of entries as it will slow down page load times simply due to all the checking that has to be done to make it work as intended. This should not be a problem as most users should not have _that_ many problematic sites and if they do perhaps RAS is not the tool for them. I say this because when a site is whitelisted it will use the specified whitelisted profile and will therefore not benefit from the regular profile changes.
 
-The whitelisted profile can be configured by user, but it is shared for all whitelisted sites to ensure a compatible fallback. **I will not be making an option to specify a profile per site**
+The whitelisted profile can be configured by the user, but it is shared for all whitelisted sites to ensure a compatible fallback. **I will not be making an option to specify a profile per site**
 
 ## Whitelist Profile
 
@@ -53,17 +49,15 @@ A whitelist entry must contain a url. The URL can be a subdomain like mail.googl
 
 In addition to specifying urls in the whitelist. Options can be added to each entry to customize how it handles certain headers and javascript options. These options will not work without a specified url for the site in question. The options take the form of
 
-`"optionname":true` 
-
-you do not need to specify false if you do not want the option whitelisted for the site.
+`"options":["option1name","option2name","optionNname"]` 
 
 So far it has the following options. The options listed are the names to use in the whitelist 
 
 ### Header Options
 * `referer` - It will send the referer header to the site if you have referers otherwise blocked
-* `xff` - It will not send the  X-Forwarded-For header if you have set to send it otherwise
-* `via` - It will not send the Via header if you have set to send it otherwise
-* `ifnonematch` - It will not send the If-None-Match header if you have set it to send it otherwise
+* `xff` - It will not send the  spoofed X-Forwarded-For header if you have set to send it
+* `via` - It will not send a spoofed Via header if you have set to send it 
+* `ifnonematch` - It will not send the spoofed If-None-Match header if you have set it to send it 
 
 ### Javascript Options
 * `windowName` - It will disable window.name protection on the site if you have it set otherwise
@@ -75,17 +69,16 @@ So far it has the following options. The options listed are the names to use in 
 
 In addition to the whitelist browser profile being used for the sites below the following options will be applied  
 
-* On youtube.com - Canvas support will be permitted (if it is blocked)
-* On site.example.com/index.php - The If-None-Match header will not be sent (if it is set to send otherwise)
-* On site.co.uk - The Referer header will be allowed (if it set otherwise). The X-Forwarded-For header will not be sent and the Via header will not be sent (if they are set to send otherwise), The window.name protection will not be injected into the site.
+* On site1.com - Canvas support will be permitted (if it is blocked). A spoofed X-Forwarded-For header will not be sent. The screen dimensions will not be spoofed and the window.name protection will be disabled if it was enabled.
+ 
+* On site2.example.com - The date and timezone will not be spoofed. A referer header will not be blocked. A spoofed if-none-match header will not sent . A spoofed via header will not be sent.
+
+* On  subdomain.site3.com/page.html only the whitelisted profile will be used. All other options set by RAS will remain the same. 
 
 ```
-{
-    "whitelist": [
-        {"url": "mail.google.com"}, 
-        {"url": "youtube.com","canvas": true},
-        {"url": "site.example.com/index.php","ifnonematch": true} 
-        {"url": "site.co.uk","referer": true,"windowName":true,"xff":true,"via":true} 
-    ]
-}
+[
+{"url": "site1.com","options": ["canvas","xff","screen","windowName"]},
+{"url": "site2.example.com","options": ["date","referer","ifnonematch","via"]},
+{"url": "subdomain.site3.com/page.html"}
+]
 ```
