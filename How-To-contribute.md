@@ -6,7 +6,9 @@ You can obtain the information needed for a browser profile by visiting the foll
 the device name and model.
 
 http://browserspy.dk/browser.php to get the general profile
+
 http://browserspy.dk/accept.php to get the headers 
+
 http://browserspy.dk/screen.php to get the screen information
 
 If you open an issue or with the information obtained from those links I can add the device profile.
