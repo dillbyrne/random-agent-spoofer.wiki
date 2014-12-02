@@ -13,7 +13,7 @@ http://browserspy.dk/accept.php to get the headers
 
 http://browserspy.dk/screen.php to get the screen information
 
-If you open an issue or with the information obtained from those links I can add the device profile.
+You can open an issue if one such as https://github.com/dillbyrne/random-agent-spoofer/issues/96 is closed and add the profile info and I will add it.
 
 
 ## Adding support for more than one language
