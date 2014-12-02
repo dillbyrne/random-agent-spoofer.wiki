@@ -1,4 +1,6 @@
+In addition to code or donations there are easy non technical ways to contribute. If you notice a browser profile missing or you would like to provide an updated version you can do so using the information below.
 
+At this time the addon only sends a spoof language header for US english. This was chosen as it was the most common language on the internet. I do wish to add more but in order to do so I need to have an example of how each browser handles that language. Some only send the exact language , some send the language and have another language as a fallback. I have provided instructions below on how to help with this. 
 
 ## Information Needed for a Browser Profile
 
@@ -16,7 +18,8 @@ If you open an issue or with the information obtained from those links I can add
 
 ## Adding support for more than one language
 
-For this step  I need to see how every browser profile sends your language header. What you can do to help is send me the output of http://browserspy.dk/accept.php for each browser you can find. Be sure to download the version of the browser for your language/region. One browser of each kind will be enough
+For this step  I need to see how every browser profile sends your language header. What you can do to help is send me the output of http://browserspy.dk/accept.php for each browser you can find. Be sure to download the version of the browser for your language/region. One browser of each kind will be enough.
+You can add the information to https://github.com/dillbyrne/random-agent-spoofer/issues/67
 
 
 
