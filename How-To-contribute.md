@@ -22,4 +22,8 @@ For this step  I need to see how every browser profile sends your language heade
 You can add the information to https://github.com/dillbyrne/random-agent-spoofer/issues/67
 
 
+## Improving the date spoofing support
+
+If you could send me the output of http://browserspy.dk/date.php it will help with research on spoofing the date and time strings. Ideally I would like to have the date spoofing set to match the language. so it will look more realistic.
+
 
