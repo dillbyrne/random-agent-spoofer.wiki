@@ -7,3 +7,5 @@
 [User Manual](https://github.com/dillbyrne/random-agent-spoofer/wiki/User-Manual) How to use RAS and an explanation of the options available
 
 [Whitelist Usage](https://github.com/dillbyrne/random-agent-spoofer/wiki/Whitelist-Usage) How to use the whitelist feature and the options available for whitelisting
+
+[How To Contribute](https://github.com/dillbyrne/random-agent-spoofer/wiki/How-To-contribute) How to contribute and help the development of RAS (Non Technical and Very Easy)
