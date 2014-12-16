@@ -73,21 +73,7 @@ There are 4 tabs
 
     * `Random` - This chooses a random number of minutes from 1 minute (the minimum) to 60 minutes (the maximum) and the profile is changed after that time has expired.
     
-    * `1 Min` - Change the profile after 1 minute of time has passed.
-
-    * `5 Mins` - Change the profile after 5 minutes of time has passed.
-
-    * `10 Mins` - Change the profile after 10 minutes of time has passed.
-
-    * `20 Mins` - Change the profile after 20 minutes of time has passed.
-
-    * `30 Mins` - Change the profile after 30 minutes of time has passed.
-
-    * `40 Mins` - Change the profile after 40 minutes of time has passed.
-
-    * `50 Mins` - Change the profile after 50 minutes of time has passed.
-
-    * `60 Min` - Change the profile after 60 minutes of time has passed.
+    * `X Min(s)` - Change the profile after X minutes of time has passed.
 
 * `Show Notifications` - Show a notification when a profile has changed. Enabled by default. An example of a notification can be seen below.
 
