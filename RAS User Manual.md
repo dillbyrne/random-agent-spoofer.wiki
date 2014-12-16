@@ -25,6 +25,11 @@ There are 4 tabs
 
 ![RAS whitelist tab](https://cloud.githubusercontent.com/assets/2903711/5453514/88ee1786-8520-11e4-8c37-6174b19234e7.png)
 
+## Context Menu Options
+
+![RAS Context Menu](https://cloud.githubusercontent.com/assets/2903711/5455405/1baa2788-8533-11e4-94ad-ac515c7df89b.png)
+
+The context menu options are a subset of those on the `Profile tab` which are explained below. When a specific profile is selected using the `Profile Tab` the context menu will show all grey icons denoting non selected for the `Default`, `Random All` and `Random Desktop` options.
 
 ## What is a profile ?
 
