@@ -147,6 +147,13 @@ The addon contains a list of profiles each of which can be specifically selected
 
 ### Accept Header Options
 
+The accept headers are enabled by default. This means that each of the headers will be used when a profile is selected. The header values are defined in the profile and match that profile. 
+
+**Note: It is highly recommended to leave these enabled so the headers sent by your browser match the rest of the profile. If you disable these you will stand out if using a non firefox profile as the headers will not match**
+
+* `Spoof Accepted Documents` - Uses the `Accept` header defined in the current profile
+* `Spoof Accepted Encodings` - Uses the `Accept-Encoding` header defined in the current profile
+* `Spoof Accepted Language` - Uses the `Accept-Language` header defined in the current profile.(US english only for now)
 
 
 ## Extras Tab Options
