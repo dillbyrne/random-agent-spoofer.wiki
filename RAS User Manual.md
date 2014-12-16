@@ -7,16 +7,38 @@ To install the addon please see the [installation instructions](https://github.c
 
  There are 2 ways to toggle the RAS state. The context menu of the mouse or `Enable RAS` option on the `Profile` tab. 
 
+## What is a profile ?
+
+As profile will be mentioned quite a lot I will explain what a profile is.
+
+A profile is a set of browser attributes and accept header values that RAS reads and applies to firefox. These values are taken from real browsers so they match the real thing.
+
+An example profile is
+
+```
+"description":"Chrome 36.0.1985.67 (Win 7 32)",
+"useragent":"Mozilla/5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/36.0.1985.67 Safari/537.36",
+"appname":"Netscape",
+"appversion":"5.0 (Windows NT 6.1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/36.0.1985.67 Safari/537.36",
+"platform":"Win32",
+"vendor":"Google Inc.",
+"vendorsub":"",
+"buildID":"",
+"oscpu":"",
+"accept_encoding":"gzip,deflate,sdch",
+"accept_default":"text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8",
+"accept_lang":"en-US,en;q=0.8",
+"pixeldepth":"24",
+"colordepth":"24",
+"screens":"800x600,1024x600,1024x768,1152x864,1280x720,1280x768,1280x800,1280x960,1280x1024,1360x768,1366x768,1440x900,1400x1050,1600x900,1600x1200,1680x1050,1920x1080,1920x1200,2048x1152,2560x1440,2560x1600",
+"profileID":"W1"
+```
 
 ## Context Menu Options
 
 ![RAS Context Menu](https://cloud.githubusercontent.com/assets/2903711/5455405/1baa2788-8533-11e4-94ad-ac515c7df89b.png)
 
-The context menu options are a subset of those on the `Profile tab` which are explained below. When a specific profile is selected using the `Profile Tab` the context menu will show all grey icons denoting non selected for the `Default`, `Random All` and `Random Desktop` options.
-
-## What is a profile ?
-
-TODO
+The context menu options are a subset of those on the `Profile tab` which are explained below. When a specific profile is selected using the `Profile Tab` the context menu will show all grey icons denoting not selected for the `Default`, `Random All` and `Random Desktop` options.
 
 ## Tabs
 There are 4 tabs
