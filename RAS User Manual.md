@@ -210,4 +210,5 @@ For instance, it is possible to imagine a malicious website that tracks users th
 
 ## Whitelist Tab Options
 
+For whitelist usage please see the [Whitelist usage](https://github.com/dillbyrne/random-agent-spoofer/wiki/Whitelist-usage)
 TODO
