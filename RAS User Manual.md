@@ -155,7 +155,8 @@ You can test headers at http://pgl.yoyo.org/http/browser-headers.php
     * `Specific Offset` - Choose a specific timezone offset . eg `-12:00` or `+04:30` etc.
 
     Time zone offsets obtained from https://en.wikipedia.org/wiki/Time_zone#List_of_UTC_offsets  
-    You can test it at browserspy.dk/date.php
+    
+    You can test it at http://browserspy.dk/date.php
 
 * `Screen size spoofing` - Spoof the screen and window dimensions.
     
@@ -168,7 +169,8 @@ You can test headers at http://pgl.yoyo.org/http/browser-headers.php
     * `Profile` - Use the values in the profile (Not yet implemented)
 
     Screen sizes obtained from https://en.wikipedia.org/wiki/Display_resolution#Computer_monitors
-    You can test it at browserspy.dk/screen.php
+    
+    You can test it at http://browserspy.dk/screen.php
 
 * `Protect window.name` - Prevents window.name from being used to store information. All current web browsers can store a fairly large amount of data (2–32 MB) via JavaScript using the DOM property window.name. This data can be used instead of session cookies and is also cross-domain. The technique can be coupled with JSON/JavaScript objects to store complex sets of session variables on the client side. This can be used for tracking visitors across different websites
 
