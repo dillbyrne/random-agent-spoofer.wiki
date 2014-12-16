@@ -156,6 +156,10 @@ The accept headers are enabled by default. This means that each of the headers w
 * `Spoof Accepted Language` - Uses the `Accept-Language` header defined in the current profile.(US english only for now)
 
 
+### Test headers
+
+You can test headers at http://pgl.yoyo.org/http/browser-headers.php
+
 ## Extras Tab Options
 
 TODO
