@@ -9,8 +9,6 @@ To install the addon please see the [installation instructions](https://github.c
 
 ## What is a profile ?
 
-As profile will be mentioned quite a lot I will explain what a profile is.
-
 A profile is a set of browser attributes and accept header values that RAS reads and applies to firefox. These values are taken from real browsers so they match the real thing.
 
 An example profile is
