@@ -1,0 +1,90 @@
+## Installation
+
+To install the addon please see the [installation instructions](https://github.com/dillbyrne/random-agent-spoofer/wiki/Installation-instructions). Once installed the added is enabled by default. This means that both profile spoofing and extras options are applied. If toggled off then nothing is applied. A blue icon is shown when RAS is enabled and A black icon is shown when it is disabled.
+
+**Note: This should only be used if you want to fully disable the addon. If you wish to disable profile spoofing then select the default profile**
+
+
+ There are 2 ways to toggle the RAS state. The context menu of the mouse or `Enable RAS` option on the `Profile` tab. 
+
+There are 4 tabs
+
+* `Profile Tab` - This allows setting the current browser profile and toggling the addon state
+
+![RAS profile tab](https://cloud.githubusercontent.com/assets/2903711/5453513/88d70140-8520-11e4-9b92-8a95009b112f.png)
+
+* `Headers Tab` - This allows setting of spoofing header options
+
+![RAS headers tab](https://cloud.githubusercontent.com/assets/2903711/5453515/89323862-8520-11e4-9453-2d7512d67078.png)
+
+* `Extras Tab` - This allows setting of extra privacy options such as canvas blocking, screen spoofing, etc
+
+![RAS extras tab](https://cloud.githubusercontent.com/assets/2903711/5453516/89359926-8520-11e4-9949-a7e5908df1cb.png)
+
+* `Whitelist Tab` - This allows specifying a whitelist profile and sites for which it is applied.
+
+![RAS whitelist tab](https://cloud.githubusercontent.com/assets/2903711/5453514/88ee1786-8520-11e4-8c37-6174b19234e7.png)
+
+
+## What is a profile ?
+
+TODO
+
+## Profile Tab Options
+
+* `Default` - Use the default browser profile. Your real firefox version and platform and the default accept headers. This is the default option when the addon is installed.
+
+* `Random (All)` - Choose a random profile from all the available profiles in the list 
+
+* `Random (Desktop)` - Choose a random profile from all the available desktop profiles in the list. This will ignore any non desktop profile. 
+
+* `Change profile on random time interval` - rotates random profiles on a timer. A random profile option must be selected  in addition to a time for this to be activated. 
+    *  `No Timer` - Do not use a timer. If a random profile option is selected and no timer has been selected then the a random profile will be chosen once per session every time the browser is started. 
+    
+    * `Per Request` - Change the profile for every http request made made by the browser. This includes requests made by sites to third parties too. As a result users of this option will see many profile changes.
+
+    * `Random` - This chooses a random number of minutes from 1 minute (the minimum) to 60 minutes (the maximum) and the profile is changed after that time has expired.
+    
+    * `1 Min` - Change the profile after 1 minute of time has passed.
+
+    * `5 Mins` - Change the profile after 5 minutes of time has passed.
+
+    * `10 Mins` - Change the profile after 10 minutes of time has passed.
+
+    * `20 Mins` - Change the profile after 20 minutes of time has passed.
+
+    * `30 Mins` - Change the profile after 30 minutes of time has passed.
+
+    * `40 Mins` - Change the profile after 40 minutes of time has passed.
+
+    * `50 Mins` - Change the profile after 50 minutes of time has passed.
+
+    * `60 Min` - Change the profile after 60 minutes of time has passed.
+
+* `Show Notifications` - Show a notification when a profile has changed. Enabled by default. An example of a notification can be seen below.
+
+![RAS example notification](https://cloud.githubusercontent.com/assets/2903711/5455038/db00fc82-852f-11e4-9a3a-05d76f3ee193.png)
+
+* `Enable RAS` - This option allows setting if RAS is enabled or not. Changing this option will also change the icon and corresponding context menu entry. **Note: This should only be used if you want to fully disable the addon. If you wish to disable profile spoofing then select the default profile**
+
+### Specific Browser Profiles
+
+![RAS expanded browser list](https://cloud.githubusercontent.com/assets/2903711/5455148/d91c65c2-8530-11e4-8b84-d62efba0c8fa.png)
+
+The addon contains a list of profiles each of which can be specifically selected by expanding the platform option such as `Mac Browsers` and selecting the specific browser you would like. When a specific browser has been selected any timers in progress are cancelled so the profile will not change from the specific choice until the user selects a new one or a random option.
+
+`Exclude` - Beside each profile entry there is an option to exclude it from the random selection. This means that if checked that profile will never be selected at random. 
+
+
+
+## Headers Tab Options
+
+TODO
+
+## Extras Tab Options
+
+TODO
+
+## Whitelist Tab Options
+
+TODO
