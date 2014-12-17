@@ -158,15 +158,15 @@ You can test headers at http://pgl.yoyo.org/http/browser-headers.php
     
     You can test it at http://browserspy.dk/date.php
 
-* `Screen size spoofing` - Spoof the screen and window dimensions.
+* `Screen size spoofing` - Spoof the screen and window dimensions including color depth & pixel depth.
     
-    * `Default` - do not spoof the window and screen values 
+    * `Default` - do not spoof the window and screen values , color depth or pixel depth
     
-    * `Random` - Choose one of the common screen sizes at random
+    * `Random` - Choose one of the common screen sizes at random per request  (color and pixel depth defined by profile)
+
+    * `Profile` - Choose one of the screen sizes defined in the profile at random per request  (color and pixel depth defined by profile)
     
-    * `WidthxHeight` - Choose a specific screen size
-   
-    * `Profile` - Use the values in the profile (Not yet implemented)
+    * `WidthxHeight` - Choose a specific screen size (color and pixel depth defined by profile)
 
     Screen sizes obtained from https://en.wikipedia.org/wiki/Display_resolution#Computer_monitors
     
