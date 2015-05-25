@@ -1,5 +1,7 @@
 In addition to code or donations there are easy non technical ways to contribute. If you notice a browser profile missing or you would like to provide an updated version you can do so using the information below.
 
+Helping out on these will provide a benefit to all users of RAS. It will allow me to focus on adding more functionality and fixing bugs as otherwise I have to spend a great deal of time hunting down all the various bits and pieces of information here and there which is extremely time consuming.
+
 ## Information Needed for a Browser Profile
 
 You can obtain the information needed for a browser profile by visiting the following links
@@ -26,14 +28,15 @@ I can add any of the firefox ones myself as mozilla makes localized versions of 
 If you live in Russia for example and your OS is in Russian and you download Chrome your default accept language header should be different from the default US Chrome accept language header.
 
 
-One browser of each kind will be enough.
+One browser of each kind will be enough. eg one Safari and one Chrome etc all with your default accept language header.
+
 You can add the information to https://github.com/dillbyrne/random-agent-spoofer/issues/67
 
 
 ## Improving the date spoofing support
 
-If you could send me the output of http://browserspy.dk/date.php it will help with research on spoofing the date and time strings. Ideally I would like to have the date spoofing set to match the language. so it will look more realistic.
+If you could send me the output of http://browserspy.dk/date.php it will help with research on spoofing the date and time strings.
 
 I need the date and time and your browser and platform as it seems there is discrepancies between date strings on different browsers on different platforms.
 
-
+You can add any information to https://github.com/dillbyrne/random-agent-spoofer/issues/66
