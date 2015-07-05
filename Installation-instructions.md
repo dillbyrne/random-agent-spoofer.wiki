@@ -13,7 +13,7 @@ Options 1 & 2 are straight forward. Option 3 will require a bit more work as you
 
 ## Obtaining the Addon SDK
 
-First you will need to [download and install the Mozilla Addon SDK](https://developer.mozilla.org/en-US/Add-ons/SDK/Tutorials/Installation).
+First you will need to [download and install the Mozilla Addon SDK](https://developer.mozilla.org/en-US/Add-ons/SDK/Tools/jpm).
 
 ## Obtaining the RAS source
 
@@ -32,13 +32,13 @@ Using a terminal change directory to that folder
 
 `cd /path/to/random-agent-spoofer`  note in windows you will need to replace the `/`'s with `\`'s
 
-Now we use the addon sdk we downloaded previously to generate the xpi from the source file with the cfx tool
+Now we use the addon sdk we downloaded previously to generate the xpi from the source file with the jpm tool
 
-`/path/to/addonsdk/bin/cfx xpi`
+`jpm xpi`
 
 ## Installing the xpi file
 
-You will now have an xpi file called random-agent-spoofer.xpi located in the current working directory
+You will now have an xpi file called jid1-AVgCeF1zoVzMjA@jetpack-x.x.x.x.xpi located in the current working directory (where x.x.x.x is the version)
 
 You can install this in firefox by pressing `CTRL`+ `o` and navigating to the xpi file or dragging and dropping the xpi file onto firefox
 
