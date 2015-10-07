@@ -58,6 +58,7 @@ So far it has the following options. The options listed are the names to use in 
 * `xff` - It will not send the  spoofed X-Forwarded-For header if you have set to send it
 * `via` - It will not send a spoofed Via header if you have set to send it 
 * `ifnonematch` - It will not send the spoofed If-None-Match header if you have set it to send it 
+* `authorization` - It will enable to send the Authorization Headers if you have disabled it
 
 ### Javascript Options
 * `windowName` - It will disable window.name protection on the site if you have it set otherwise
