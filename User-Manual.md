@@ -1,3 +1,5 @@
+This section is out of date and will be updated later this week . 20/10/15
+
 ## Installation
 
 To install the addon please see the [installation instructions](https://github.com/dillbyrne/random-agent-spoofer/wiki/Installation-instructions). Once installed the added is enabled by default. This means that both profile spoofing and extras options are applied. If toggled off then nothing is applied. A blue icon is shown when RAS is enabled and A black icon is shown when it is disabled.
