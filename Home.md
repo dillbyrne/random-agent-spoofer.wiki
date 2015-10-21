@@ -1,4 +1,4 @@
-### Welcome to the random-agent-spoofer wiki!
+### Welcome to the Random Agent Spoofer wiki!
 
 ### Information
 
