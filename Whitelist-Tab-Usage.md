@@ -76,11 +76,11 @@ So far it has the following options. The options listed are the names to use in 
 
 In addition to the whitelist browser profile being used for the sites below the following options will be applied  
 
-* On site1.com - Canvas support will be permitted (if it is blocked). A spoofed X-Forwarded-For header will not be sent. The screen dimensions will not be spoofed and the window.name protection will be disabled if it was enabled.
+  * On site1.com - Canvas support will be permitted (if it is blocked). A spoofed X-Forwarded-For header will not be sent. The screen dimensions will not be spoofed and the window.name protection will be disabled if it was enabled.
  
-* On site2.example.com - The date and timezone will not be spoofed. A referer header will not be blocked. A spoofed if-none-match header will not sent . A spoofed via header will not be sent.
+  * On site2.example.com - The date and timezone will not be spoofed. A referer header will not be blocked. A spoofed if-none-match header will not sent . A spoofed via header will not be sent.
 
-* On  subdomain.site3.com/page.html only the whitelisted profile will be used. All other options set by RAS will remain the same. 
+  * On  subdomain.site3.com/page.html only the whitelisted profile will be used. All other options set by RAS will remain the same. 
 
 ```
 [
