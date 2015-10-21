@@ -1,17 +1,13 @@
-This section is out of date and will be updated later this week . 20/10/15
+This section is currently being rewritten for the upcoming release of version 0.9.5.4
 
 ## Installation
 
-To install the addon please see the [installation instructions](https://github.com/dillbyrne/random-agent-spoofer/wiki/Installation-instructions). Once installed the added is enabled by default. This means that both profile spoofing and extras options are applied. If toggled off then nothing is applied. A blue icon is shown when RAS is enabled and A black icon is shown when it is disabled.
+To install the addon please see the [installation instructions](https://github.com/dillbyrne/random-agent-spoofer/wiki/Installation-instructions). 
 
-**Note: This should only be used if you want to fully disable the addon. If you wish to disable profile spoofing then select the default profile**
-
-
- There are 2 ways to toggle the RAS state. The context menu of the mouse or `Enable RAS` option on the `Profile` tab. 
 
 ## What is a profile ?
 
-A profile is a set of browser attributes and accept header values that RAS reads and applies to firefox. These values are taken from real browsers so they match the real thing.
+A profile is a set of browser attributes and accept header values that RAS reads and applies to firefox in various ways (by modifying internal preferences,by injecting javascript and by modifying headers). These values are taken from real browsers so they match the real thing. Many people mistake a profile with a simple user agent string, which as you can see below is not the case. 
 
 An example profile is
 
@@ -34,66 +30,36 @@ An example profile is
 "profileID":"W1"
 ```
 
-## Context Menu Options
-
-![RAS Context Menu](https://cloud.githubusercontent.com/assets/2903711/5455405/1baa2788-8533-11e4-94ad-ac515c7df89b.png)
-
-The context menu options are a subset of those on the `Profile tab` which are explained below. When a specific profile is selected using the `Profile Tab` the context menu will show all grey icons denoting not selected for the `Default`, `Random All` and `Random Desktop` options.
 
 ## Tabs
-There are 4 tabs
+There are 5 tabs in the RAS Panel 
 
 * `Profile Tab` - This allows setting the current browser profile and toggling the addon state
 
-![RAS profile tab](https://cloud.githubusercontent.com/assets/2903711/5453513/88d70140-8520-11e4-9b92-8a95009b112f.png)
+![Profile Tab](https://cloud.githubusercontent.com/assets/2903711/10640902/d5a5de06-780e-11e5-94c1-b29724acd132.png)
 
 * `Headers Tab` - This allows setting of spoofing header options
 
-![RAS headers tab](https://cloud.githubusercontent.com/assets/2903711/5453515/89323862-8520-11e4-9453-2d7512d67078.png)
+![Headers Tab](https://cloud.githubusercontent.com/assets/2903711/10640903/d5cc492e-780e-11e5-8d08-4bdf33d849a3.png)
 
-* `Extras Tab` - This allows setting of extra privacy options such as canvas blocking, screen spoofing, etc
+* `Options Tab` - This allows setting of extra privacy options such as canvas blocking, screen spoofing, etc
 
-![RAS extras tab](https://cloud.githubusercontent.com/assets/2903711/5453516/89359926-8520-11e4-9949-a7e5908df1cb.png)
+![Options Tab](https://cloud.githubusercontent.com/assets/2903711/10640905/d5cf917e-780e-11e5-8ffa-403766eaa3d9.png)
 
 * `Whitelist Tab` - This allows specifying a whitelist profile and sites for which it is applied.
 
-![RAS whitelist tab](https://cloud.githubusercontent.com/assets/2903711/5453514/88ee1786-8520-11e4-8c37-6174b19234e7.png)
+![Whitelist Tab](https://cloud.githubusercontent.com/assets/2903711/10640904/d5cf3544-780e-11e5-9495-fdfc25489a39.png)
+
+* `About Tab` - This specifies useful links such as how to report a problem and a link to this user manual
+
+![About Tab](https://cloud.githubusercontent.com/assets/2903711/10640906/d5cfea3e-780e-11e5-8e16-4adf3ba8898a.png)
 
 
-## Profile Tab Options
+## Profile Tab 
+ 
+TODO
 
-* `Default` - Use the default browser profile. Your real firefox version and platform and the default accept headers. This is the default option when the addon is installed.
-
-* `Random (All)` - Choose a random profile from all the available profiles in the list 
-
-* `Random (Desktop)` - Choose a random profile from all the available desktop profiles in the list. This will ignore any non desktop profile. 
-
-* `Change profile on random time interval` - rotates random profiles on a timer. A random profile option must be selected  in addition to a time for this to be activated. 
-    *  `No Timer` - Do not use a timer. If a random profile option is selected and no timer has been selected then the a random profile will be chosen once per session every time the browser is started. 
-    
-    * `Per Request` - Change the profile for every http request made made by the browser. This includes requests made by sites to third parties too. As a result users of this option will see many profile changes.
-
-    * `Random` - This chooses a random number of minutes from 1 minute (the minimum) to 60 minutes (the maximum) and the profile is changed after that time has expired.
-    
-    * `X Min(s)` - Change the profile after X minutes of time has passed.
-
-* `Show Notifications` - Show a notification when a profile has changed. Enabled by default. An example of a notification can be seen below.
-
-![RAS example notification](https://cloud.githubusercontent.com/assets/2903711/5455038/db00fc82-852f-11e4-9a3a-05d76f3ee193.png)
-
-* `Enable RAS` - This option allows setting if RAS is enabled or not. Changing this option will also change the icon and corresponding context menu entry. **Note: This should only be used if you want to fully disable the addon. If you wish to disable profile spoofing then select the default profile**
-
-### Specific Browser Profiles
-
-![RAS expanded browser list](https://cloud.githubusercontent.com/assets/2903711/5455148/d91c65c2-8530-11e4-8b84-d62efba0c8fa.png)
-
-The addon contains a list of profiles each of which can be specifically selected by expanding the platform option such as `Mac Browsers` and selecting the specific browser you would like. When a specific browser has been selected any timers in progress are cancelled so the profile will not change from the specific choice until the user selects a new one or a random option.
-
-`Exclude` - Beside each profile entry there is an option to exclude it from the random selection. This means that if checked that profile will never be selected at random. 
-
-
-
-## Headers Tab Options
+## Headers Tab
 
 * `Disable Authorization header` - Prevents the authorization header from being sent by the browser. Many browsers allow web sites to send hidden authentication data to third party sites. Example: <link rel="stylesheet" type="text/css" href="http://Session:638431048@example.com/auth.css.php">
 
@@ -131,7 +97,7 @@ The addon contains a list of profiles each of which can be specifically selected
     * `None` - Do not send the DNT header at all
     * `Enabled` - Adds a header (DNT: 1), indicating that the user does not want to be tracked. The browser user has no control over whether the request is honoured by the site or not.
 
-### Accept Header Options
+### Accept Headers
 
 The accept headers are enabled by default. This means that each of the headers will be used when a profile is selected. The header values are defined in the profile and match that profile. 
 
@@ -146,7 +112,7 @@ The accept headers are enabled by default. This means that each of the headers w
 
 You can test headers at http://pgl.yoyo.org/http/browser-headers.php
 
-## Extras Tab Options
+## Options Tab 
 
 * `Time zone spoofing (UTC)` - Spoof the date and time zone. 
 
@@ -210,6 +176,24 @@ For instance, it is possible to imagine a malicious website that tracks users th
 * `Disable search suggestions` - Prevent firefox from sending queries as you type them.
 
 
-## Whitelist Tab Options
+## Whitelist Tab
 
 For whitelist usage please see the [Whitelist usage](https://github.com/dillbyrne/random-agent-spoofer/wiki/Whitelist-usage)
+
+## About Tab
+
+This tab lists the contributors and licence information in addition to the following links
+
+* Source code - Links to the github repository
+* Report problems - Links to the bug reporting guide
+* Wiki - Links to the wiki hosted on github
+* User manual - links to this guide
+* Suggest improvements - Links to the github issue tracker
+
+
+
+## Context Menu Options
+
+![RAS Context Menu](https://addons.cdn.mozilla.net/user-media/previews/full/166/166848.png?modified=1445265457)
+
+![RAS Temporary Email Option](https://addons.cdn.mozilla.net/user-media/previews/full/166/166850.png?modified=1445265457)
