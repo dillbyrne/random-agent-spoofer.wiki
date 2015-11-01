@@ -2,9 +2,9 @@ This section allows setting the current browser profile , the random profile cha
 
 ![Profile Tab](https://cloud.githubusercontent.com/assets/2903711/10640902/d5a5de06-780e-11e5-94c1-b29724acd132.png)
 
-# Explanation of options
+## Explanation of options
 
-## Profile Selection
+### Profile Selection
 
 * `Real Profile` - This will use the default profile and it attributes. This profile is not included in any random selection.
 * `Random` - This will select from all available profiles.
@@ -14,7 +14,7 @@ This section allows setting the current browser profile , the random profile cha
 * `A specific profile` can also be selected by expanding the browser sections and clicking the desired profile.
 ![Specific Profile Selection](https://cloud.githubusercontent.com/assets/2903711/10869330/8d21cbd8-80a4-11e5-8654-74a25d81cb27.png)
 
-## Random mode options
+### Random mode options
 
 Certain options are only visible when the are applicable. The following options will only apply when a random mode is selected
 
