@@ -38,5 +38,9 @@ An example profile is
 
 ### Explanation of profile entries
 
-TODO 
+* `Description` - A simple description of the profile. Usually consists of browser, version and Platform or OS version. This is also used in notifications and tooltips
+
+* `useragent` - The useragent string for the profile
+* `useragent` - The useragent string for the profile
+* `useragent` - The useragent string for the profile
 
