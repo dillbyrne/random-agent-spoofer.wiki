@@ -104,18 +104,18 @@ For instance, it is possible to imagine a malicious website that tracks users th
 
 * `Disable plugin name enumeration` - Prevents a website from enumerating plugins. They must directly get a plugin name instead of looping through all of the plugins. This was removed in firefox 41, but still works in the ESR release. [There is an issue open to look for a work around](https://github.com/dillbyrne/random-agent-spoofer/issues/283)
 
-* `Disable CSS visited links` - This option is no longer necessary and needs to be removed
+* `Disable CSS visited links` - This option is no longer necessary and needs to be removed. See [Plugging the CSS history leak](https://blog.mozilla.org/security/2010/03/31/plugging-the-css-history-leak/)
 
 ## Reporting Options
 
-* `Disable safe browsing (Google)`
+* `Disable safe browsing (Google)` - Disables Comparing visited URLs against a blacklist or submitting URLs to a third party (Google) to determine whether a site is legitimate
 
-* `Disable safe browsing downloads check (Google)`
+* `Disable safe browsing downloads check (Google)` - See [How does phishing and malware protection work in firefox](https://support.mozilla.org/en-US/kb/how-does-phishing-and-malware-protection-work)
 
-* `Disable safe browsing malware check (Google)`
+* `Disable safe browsing malware check (Google)` - Disables downloading a malware list (from Google) to compare against data the user downloads. In the event the user downloads known malware, a warning can be displayed. This preference determines whether to enable these malware checks. Also See above link
 
-* `Disable browser health reports`
+* `Disable browser health reports` - See [Understanding browser health reports](https://support.mozilla.org/en-US/kb/firefox-health-report-understand-your-browser-perf)
 
-* `Disable health report uploads`
+* `Disable health report uploads` - See above link
 
-* `Disable telemetry reports` 
+* `Disable telemetry reports` - See [Telemetry FAQ](https://wiki.mozilla.org/Telemetry/FAQ)
