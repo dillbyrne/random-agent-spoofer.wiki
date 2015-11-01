@@ -74,36 +74,37 @@ For instance, it is possible to imagine a malicious website that tracks users th
 
 * `Disable search suggestions` - Prevent firefox from sending queries as you type them.
 
-* `Disable dom performance` -
+* `Disable dom performance` - Disable performance timing https://bugzilla.mozilla.org/show_bug.cgi?id=870667
 
-* `Disable dom resource timing` -
+* `Disable dom resource timing` - Disables resource timing
 
-* `Disable battery api` -
-
-* `Disable gamepad api` -
-
-* `Use click to play for plugins` -
-
-* `Block active mixed content`
-
-* `Block display mixed content`
-
-* `Disable browser pings`
-
-* `Disable web beacons`
-
-* `Disable clipboard events`
-
-* `Disable context menu events`
-
-* `Enable tracking protection`
-
-* `Disable plugin name enumeration`
-
-* `Disable CSS visited links` 
+ "Statistical fingerprinting is a privacy concern where a malicious web site may determine whether a user has visited a third-party web site by measuring the timing of cache hits and misses of resources in the third-party web site. Though the PerformanceResourceTiming interface gives timing information for resources in a document, the cross-origin restrictions prevent making this privacy concern any worse than it is today using the load event on resources to measure timing to determine cache hits and misses." [W3 Resource Timing](http://www.w3.org/TR/resource-timing/)
 
 
 
+* `Disable battery api` -  Disables Battery API. See [The leaking battery – A privacy analysis of the HTML5 Battery Status API](https://eprint.iacr.org/2015/616.pdf)
+
+* `Disable gamepad api` - Disables the gamepad API
+
+* `Use click to play for plugins` - By enabling Click to Play, web content that requires plugins such as Java, Flash, Silverlight, Adobe Reader, QuickTime, and more will be disabled by default. Users must manually Click to Play plugin content on any given web page in order for the content to load. This provides a useful security control, so that malicious content is not automatically executed by the browser. (Recommended)
+
+* `Block active mixed content` - 
+
+* `Block display mixed content` -
+
+* `Disable browser pings` - 
+
+* `Disable web beacons` -
+
+* `Disable clipboard events` -
+
+* `Disable context menu events` -
+
+* `Enable tracking protection` -
+
+* `Disable plugin name enumeration` -
+
+* `Disable CSS visited links` -
 
 ## Reporting Options
 
