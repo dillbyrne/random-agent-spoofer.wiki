@@ -88,19 +88,19 @@ For instance, it is possible to imagine a malicious website that tracks users th
 
 * `Use click to play for plugins` - By enabling Click to Play, web content that requires plugins such as Java, Flash, Silverlight, Adobe Reader, QuickTime, and more will be disabled by default. Users must manually Click to Play plugin content on any given web page in order for the content to load. This provides a useful security control, so that malicious content is not automatically executed by the browser. (Recommended)
 
-* `Block active mixed content` - 
+* `Block active mixed content` -  Blocks Mixed Active Content (a.k.a. Mixed Script Content) See [Mixed Content Explained](https://blog.mozilla.org/tanvi/2013/04/10/mixed-content-blocking-enabled-in-firefox-23/)
 
-* `Block display mixed content` -
+* `Block display mixed content` - Blocks Mixed Passive Content (a.k.a. Mixed Display Content) See [Mixed Content Explained](https://blog.mozilla.org/tanvi/2013/04/10/mixed-content-blocking-enabled-in-firefox-23/)
 
-* `Disable browser pings` - 
+* `Disable browser pings` - Prevents sending a POST request to URI(s) listed in the ping attribute of <a> HTML elements. See [MozillaZone preference page](http://kb.mozillazine.org/Browser.send_pings)
 
-* `Disable web beacons` -
+* `Disable web beacons` - Disables web beacons
 
-* `Disable clipboard events` -
+* `Disable clipboard events` - Prevents websites from getting notifications if the user copies, pastes, or cuts something from a the site, and it prevents a site from knowing which part of the page had been selected. The emitting of the oncopy, oncut and onpaste events are controlled by this preference.
 
-* `Disable context menu events` -
+* `Disable context menu events` - Web pages won't be allowed to manipulate or block the context menu
 
-* `Enable tracking protection` -
+* `Enable tracking protection` -  Uses data provided by Disconnect to block certain web trackers from being executed on websites that you visit.
 
 * `Disable plugin name enumeration` -
 
