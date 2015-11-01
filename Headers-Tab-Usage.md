@@ -15,17 +15,7 @@ This tab allows the spoofing, modifying and blocking of different header options
 
 * `Send Spoofed If-None-Match headers` - As ETags are cached by the browser, and returned with subsequent requests for the same resource, a tracking server can simply repeat any ETag received from the browser to ensure an assigned ETag persists indefinitely. To combat this we send a random alphanumerical string that never matches the resource and the browser is forced to redownload the item at every request. I would like to improve on this so we eventually send nothing but have not been able to get a better solution thus far  . You can test it at http://lucb1e.com/rp/cookielesscookies/ 
 
-* `Send Spoofed X-Forwarded-For header` - This is optional and sends a spoofed but valid random IP address or a user specified one. The X-Forwarded-For (XFF) HTTP header field is a de facto standard for identifying the originating IP address of a client connecting to a web server through an HTTP proxy or load balancer . for more information see https://en.wikipedia.org/wiki/X-Forwarded-For 
-
-    **Note: this will not hide your IP but it can make it look like you used a proxy**
-
-    * `Random` - A random IP address will be chosen.
-
-    * `Custom` - A custom IP address can be specified. 
-
-It is validated in real time. A green border means the IP is valid and a red border means the IP is invalid. In the case of an invalid IP. The last known valid IP will be used.
-
-* `Send Spoofed Via headers` - This is optional and sends a spoofed but valid random IP address or a user specified one. The via header is similar to the `X-Forwarded-For` header. It will make it look like the request was routed through a gateway. 
+* `Spoof Via header` - This is optional and sends a spoofed but valid random IP address or a user specified one. The via header is similar to the `X-Forwarded-For` header. It will make it look like the request was routed through a gateway. 
 
     The Via general-header must be used by gateways and proxies to indicate the intermediate protocols and recipients. For example, a request message could be sent from an HTTP/1.0 user agent to an internal proxy code-named "fred", which uses HTTP/1.1 to forward the request to a public proxy at nowhere.com, which completes the request by forwarding it to the origin server at www.ics.uci.edu. The request received by www.ics.uci.edu would then have the following `Via` header field: 
 
@@ -35,17 +25,27 @@ It is validated in real time. A green border means the IP is valid and a red bor
 
     * `Random` - A random IP address will be chosen.
 
-    * `Custom` - A custom IP address can be specified. It is validated in real time. A green border means the IP is valid and a red border means the IP is invalid. In the case of an invalid IP. The last known valid IP will be used.
+    * `Custom` - A custom IP address can be specified. 
+
+        * It is validated in real time. A green border means the IP is valid and a red border means the IP is invalid. In the case of an invalid IP. The last known valid IP will be used.
+
+* `Spoof X-Forwarded-For header` - This is optional and sends a spoofed but valid random IP address or a user specified one. The X-Forwarded-For (XFF) HTTP header field is a de facto standard for identifying the originating IP address of a client connecting to a web server through an HTTP proxy or load balancer . for more information see https://en.wikipedia.org/wiki/X-Forwarded-For 
+
+    **Note: this will not hide your IP but it can make it look like you used a proxy**
+
+    * `Random` - A random IP address will be chosen.
+
+    * `Custom` - A custom IP address can be specified. 
+
+        * It is validated in real time. A green border means the IP is valid and a red border means the IP is invalid. In the case of an invalid IP. The last known valid IP will be used.
+
+
 
 * `Referer header` - This allows sending or blocking of the `Referer` header. The `Referer` request-header field allows the client to specify the address (URI) of the resource from which the URL has been requested.
 
     * `None` - Do not send the referer header at all
     * `Default` - Use the default referer settings
 
-* `DNT header` - This allows sending or blocking of the Do Not Track header. https://en.wikipedia.org/wiki/Do_Not_Track
-
-    * `None` - Do not send the DNT header at all
-    * `Enabled` - Adds a header (DNT: 1), indicating that the user does not want to be tracked. The browser user has no control over whether the request is honoured by the site or not.
 
 ## Accept Header Options
 
