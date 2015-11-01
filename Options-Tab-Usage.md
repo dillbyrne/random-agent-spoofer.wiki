@@ -102,9 +102,9 @@ For instance, it is possible to imagine a malicious website that tracks users th
 
 * `Enable tracking protection` -  Uses data provided by Disconnect to block certain web trackers from being executed on websites that you visit.
 
-* `Disable plugin name enumeration` -
+* `Disable plugin name enumeration` - Prevents a website from enumerating plugins. They must directly get a plugin name instead of looping through all of the plugins. This was removed in firefox 41, but still works in the ESR release. [There is an issue open to look for a work around](https://github.com/dillbyrne/random-agent-spoofer/issues/283)
 
-* `Disable CSS visited links` -
+* `Disable CSS visited links` - This option is no longer necessary and needs to be removed
 
 ## Reporting Options
 
