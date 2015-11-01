@@ -2,5 +2,24 @@ This section allows setting the current browser profile , the random profile cha
 
 ![Profile Tab](https://cloud.githubusercontent.com/assets/2903711/10640902/d5a5de06-780e-11e5-94c1-b29724acd132.png)
 
-### Explanation of options
-* TODO
+## Explanation of options
+
+## Profile Selection
+
+* `Real Profile` - This will use the default profile and it attributes. This profile is not included in any random selection.
+* `Random` - This will select from all available profiles.
+* `Random (Desktop)` - This will select from desktop profiles only.
+* `Random (Mobile)` - This will select from mobile profiles only
+* `Random X Browsers` - This will limit random selection to the OS / Platform  only. (E.g Random Windows Browsers)
+* `A specific profile` can also be selected by expanding the browser sections and clicking the desired profile.
+
+## Random mode options
+
+Certain options are only visible when the are applicable. The following options will only apply when a random mode is selected
+
+* `Change periodically` - Changes the profile randomly at the chosen interval.  
+    * `No` - Change will only occur on a browser restart
+    * `Random` - Change will occur between 1 and 60 minutes
+    * `Every N minute(s)` - Change will occur after N amount of time
+
+* `Exclude` - Profiles can be excluded from random selection by selecting a checkbox beside the desired profile. **This means that the profile will never be selected in any random mode**. Excluded profiles can still be selected specifically however.
