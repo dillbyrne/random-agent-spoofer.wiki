@@ -2,7 +2,7 @@ This section allows setting the current browser profile , the random profile cha
 
 ![Profile Tab](https://cloud.githubusercontent.com/assets/2903711/10640902/d5a5de06-780e-11e5-94c1-b29724acd132.png)
 
-## Explanation of options
+# Explanation of options
 
 ## Profile Selection
 
