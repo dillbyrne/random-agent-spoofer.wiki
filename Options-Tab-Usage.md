@@ -4,15 +4,14 @@ This section contains various privacy options such as canvas blocking, screen sp
 
 ### Explanation of options
 
-TODO
+## Script Injection Options
 
+* `Enable Script Injection` - Enables the use of script injection
 
 * `Time zone spoofing (UTC)` - Spoof the date and time zone. 
 
-    * `Default` - do not spoof the date and time zone
-
+    * `Default` - Do not spoof the date and time zone
     * `Random` - Choose a random timezone offset and adjust the date accordingly
-    
     * `Specific Offset` - Choose a specific timezone offset . eg `-12:00` or `+04:30` etc.
 
     Time zone offsets obtained from https://en.wikipedia.org/wiki/Time_zone#List_of_UTC_offsets  
@@ -21,15 +20,12 @@ TODO
 
 * `Screen size spoofing` - Spoof the screen and window dimensions including color depth & pixel depth.
     
-    * `Default` - do not spoof the window and screen values , color depth or pixel depth
-    
+    * `Default` - Do not spoof the window and screen values , color depth or pixel depth
     * `Random` - Choose one of the common screen sizes at random per request  (color and pixel depth defined by profile)
+    * `Profile` - Choose one of the screen sizes defined in the profile at random per request (Most accurate and includes correct sizes for mobiles)
+    * `WidthxHeight` - Choose a specific screen size (The specific options are for desktops only as mobiles vary too much)
 
-    * `Profile` - Choose one of the screen sizes defined in the profile at random per request  (color and pixel depth defined by profile)
-    
-    * `WidthxHeight` - Choose a specific screen size (color and pixel depth defined by profile)
-
-    Screen sizes obtained from https://en.wikipedia.org/wiki/Display_resolution#Computer_monitors
+    Desktop Screen sizes obtained from https://en.wikipedia.org/wiki/Display_resolution#Computer_monitors
     
     You can test it at http://browserspy.dk/screen.php
 
@@ -37,15 +33,27 @@ TODO
 
 * `Disable canvas support` - This prevents the canvas element from working properly preventing a site from obtaining a fingerprint. Canvas fingerprinting works by exploiting the HTML5 canvas element. When a user visits a website with canvas fingerprinting, their browser is instructed to "draw" a hidden line of text or 3D graphic that is then converted to a digital token. Variations in which GPU is installed or the graphics driver cause the variations in the rendered digital token. The token can be stored and shared with advertising partners to identify users when they visit affiliated websites. A profile can be created from the user's browsing activity allowing advertisers to target advertising to the user's inferred demographics and preferences. You can test it at http://www.browserleaks.com/canvas 
 
-* `Use standard font set` -  limits fonts to a standard set (monospace, serif, times new roman) to reduce the set of fonts available to websites. The number and type of fonts installed on your system may, under certain circumstances, strongly contribute to your unique identification. Your fonts might even be read without JavaScript! This is possible, as a website may force loading web fonts if the respective font is not installed on your local computer. If the site forbids font caching, the fonts will be reloaded on any access. You can test your fonts at http://www.browserleaks.com/fonts
+* `Limit tab history to 2` - Prevents a web site from counting how many pages you have visited before visiting it. 
 
-* `Limit tab history to 2` - Using the attribute "history.length", a web site can see how many pages you have visited before. 
+## Standard Options
 
-* `Disable browser and download history` - Prevent the browser from storing browsing and download history 
+	
+* `Limit detectable fonts` - limits fonts to a standard set (monospace, serif, sans-serif and default with later versions of firefox) to reduce the set of fonts available to websites. The number and type of fonts installed on your system may, under certain circumstances, strongly contribute to your unique identification. Your fonts might even be read without JavaScript! This is possible, as a website may force loading web fonts if the respective font is not installed on your local computer. If the site forbids font caching, the fonts will be reloaded on any access. You can test your fonts at http://www.browserleaks.com/fonts and http://www.lalit.org/lab/javascript-css-font-detect/
 
-* `Disable browser cache` - Prevent the browser from caching resources. This can also be used to prevent etags.
+* `Disable local dom storage` - Disables client-side session and persistent storage for web pages
 
-* `Disable geolocation` - Disables geolocation API. The W3C Geolocation API provides a simple, high-level JavaScript API to allow web sites to request location information — primarily latitude and longitude coordinates — from web browsers, whether on a mobile phone or a laptop computer or any other Web-capable device. The API itself is agnostic to how the browser or device determines the current location: a phone or other mobile device might use a Global Positioning System (GPS) receiver, while a laptop's location might be triangulated from nearby Wi-Fi networks or inferred from its IP address. you can test it at http://www.browserleaks.com/geo
+* `Disable browsing and download history` -  The browser will not remember pages you have visited or downloads
+
+* `Disable memory cache` - The browser's memory cache is disabled and thus not used. (This can break some sites)
+
+* `Disable disk cache` -  Disk cache is not used (This can break some sites).
+
+* `Disable network cache` -  This preference controls whether to cache files retrieved by HTTP or HTTPS either in memory (memory cache) or on disk (disk cache). (To use the memory or disk cache this preference must be enabled) 
+
+* `Enable geolocation` - Enables the geolocation API. The W3C Geolocation API provides a simple, high-level JavaScript API to allow web sites to request location information — primarily latitude and longitude coordinates — from web browsers, whether on a mobile phone or a laptop computer or any other Web-capable device. The API itself is agnostic to how the browser or device determines the current location: a phone or other mobile device might use a Global Positioning System (GPS) receiver, while a laptop's location might be triangulated from nearby Wi-Fi networks or inferred from its IP address.
+
+RAS currently supports two geolocation API's Mozilla's API and Google's API.
+you can test it at http://www.browserleaks.com/geo
 
 * `Disable link prefetching` - Link prefetching is a browser mechanism, which utilizes browser idle time to download or prefetch documents that the user might visit in the near future. A web page provides a set of prefetching hints to the browser, and after the browser is finished loading the page, it begins silently prefetching specified documents and stores them in its cache. When the user visits one of the prefetched documents, it can be served up quickly out of the browser's cache. 
 
@@ -53,12 +61,10 @@ TODO
 
     Read more at  https://developer.mozilla.org/en-US/docs/Web/HTTP/Link_prefetching_FAQ
 
-
 * `Disable DNS prefetching` - Disables DNS prefetching. This is a feature by which Firefox proactively performs domain name resolution on both links that the user may choose to follow as well as URLs for items referenced by the document, including images, CSS, JavaScript, and so forth.
 
     From a security point of view, the negative aspect of DNS prefetching is the large number of DNS queries it induces, which may give helpful information to an attacker for the development of potential attacks.
 For instance, it is possible to imagine a malicious website that tracks users through links to specific domains within HTML pages, and by observing the DNS resolution requests made by the browser for these domains.
-
 
 * `Disable webGL` - This disables webGL support. WebGL provides a Javascript API for rendering 3D graphics in a canvas element. It may be used to fingerprint the performance of your computer graphics. You can test it at http://www.browserleaks.com/webgl
 
@@ -67,3 +73,48 @@ For instance, it is possible to imagine a malicious website that tracks users th
 * `Disable pdfjs` - Disable firefox's built in pdf reader if you would rather not have firefox open PDF's.
 
 * `Disable search suggestions` - Prevent firefox from sending queries as you type them.
+
+* `Disable dom performance` -
+
+* `Disable dom resource timing` -
+
+* `Disable battery api` -
+
+* `Disable gamepad api` -
+
+* `Use click to play for plugins` -
+
+* `Block active mixed content`
+
+* `Block display mixed content`
+
+* `Disable browser pings`
+
+* `Disable web beacons`
+
+* `Disable clipboard events`
+
+* `Disable context menu events`
+
+* `Enable tracking protection`
+
+* `Disable plugin name enumeration`
+
+* `Disable CSS visited links` 
+
+
+
+
+## Reporting Options
+
+* `Disable safe browsing (Google)`
+
+* `Disable safe browsing downloads check (Google)`
+
+* `Disable safe browsing malware check (Google)`
+
+* `Disable browser health reports`
+
+* `Disable health report uploads`
+
+* `Disable telemetry reports` 
