@@ -52,9 +52,9 @@ A green border indicates a valid IP and a red border indicates an invalid IP. In
     * checked - spoof the referrer and use the target URI instead.
 
 * `Referer X Origin Policy` 
-`Always send` - always send referrer (default).
-`Match base domain`- only send if base domains match.
-`Match host` - only send if hosts match
+    * `Always send` - always send referrer (default).
+    * `Match base domain`- only send if base domains match.
+    * `Match host` - only send if hosts match
 
 * `Referer Trimming Policy` - This option specifies if the referer header is trimmed and how it is trimmed.
     * `send full URI`
@@ -79,7 +79,7 @@ Note: RAS profiles have support for different Accept language header values so s
 
 I could easily find the correct language headers for different regions for firefox but I rely on users for the other browsers since I could not find them. If you tell me what your native accept language headers are I will add them in. Note they must be the default version of the browser for your region this is so I can be sure the headers are the default versions and will not make the user stand out. So if you're in Argentina for example download Chrome and visit http://pgl.yoyo.org/http/browser-headers.php and tell me the accept language header.
 
-See [RAS profiles explained](https://github.com/dillbyrne/random-agent-spoofer/wiki/Profiles-Explained) ro see how the accepted languages fit into a profile
+See [RAS profiles explained](https://github.com/dillbyrne/random-agent-spoofer/wiki/Profiles-Explained) to see how the accepted languages fit into a profile
 
 
 
