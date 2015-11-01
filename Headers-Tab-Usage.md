@@ -2,9 +2,9 @@ This tab allows the spoofing, modifying and blocking of different header options
 
 ![Headers Tab](https://cloud.githubusercontent.com/assets/2903711/10640903/d5cc492e-780e-11e5-8d08-4bdf33d849a3.png)
 
-# Explanation of options
+## Explanation of options
 
-## Standard Options
+### Standard Options
 
 * `Disable Authorization header` - Prevents the authorization header from being sent by the browser. Many browsers allow web sites to send hidden authentication data to third party sites. Example: <link rel="stylesheet" type="text/css" href="http://Session:638431048@example.com/auth.css.php">
 
@@ -80,6 +80,3 @@ Note: RAS profiles have support for different Accept language header values so s
 I could easily find the correct language headers for different regions for firefox but I rely on users for the other browsers since I could not find them. If you tell me what your native accept language headers are I will add them in. Note they must be the default version of the browser for your region this is so I can be sure the headers are the default versions and will not make the user stand out. So if you're in Argentina for example download Chrome and visit http://pgl.yoyo.org/http/browser-headers.php and tell me the accept language header.
 
 See [RAS profiles explained](https://github.com/dillbyrne/random-agent-spoofer/wiki/Profiles-Explained) to see how the accepted languages fit into a profile
-
-
-
