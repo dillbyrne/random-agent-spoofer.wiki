@@ -1,4 +1,4 @@
-This manual is currently being rewritten for the upcoming release of version 0.9.5.4. 
+This manual is currently being rewritten for version 0.9.5.5. Thank you for your patience
 
 ### Installation
 
