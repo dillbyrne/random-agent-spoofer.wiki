@@ -2,7 +2,7 @@ This manual is currently being rewritten for version 0.9.5.5. Thank you for your
 
 ### Installation
 
-* [installation instructions](https://github.com/dillbyrne/random-agent-spoofer/wiki/Installation-instructions). 
+* Install from https://addons.mozilla.org/en-US/firefox/addon/random-agent-spoofer/
 
 ### General Usage
 
