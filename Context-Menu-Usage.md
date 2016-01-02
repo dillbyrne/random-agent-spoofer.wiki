@@ -7,7 +7,7 @@ The RAS context menu provides a quick way to access certain RAS options.
 The options include
 
 * Toggle RAS state. 
-  * Enabled : (blue (everything ) or grey(real profile is active but everything else )) 
+  * Enabled : blue or grey (color is to indicate if profile spoofing is active, all other non profile options work as normal) 
   * Disabled : red (everything disabled)
 
 * Options for profile selection
