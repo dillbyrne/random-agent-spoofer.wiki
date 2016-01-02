@@ -10,7 +10,7 @@ The whitelist is disabled by default and the user must explicitly enable it usin
 
 * Whitelist Profile
 
-The whitelist browser profile will be used for all URLs in the whitelist instead of the currently spoofed profile.
+The whitelist browser profile will be used for all URLs in the whitelist instead of the currently *spoofed* profile. If the real profile is enabled and the current url is in the whitelist then the real profile will be used instead but in all other cases when visiting a whitelisted site with a spoofed profile the whitelist profile is used. If the real profile is used certain options can still be whitelisted such as permitting the canvas for example.
 
 The user can specify a whitelist using a dropdown item on the whitelist tab.
 ![Whitelist profile 1](https://cloud.githubusercontent.com/assets/2903711/4543488/bfa797f6-4e2b-11e4-9b52-4c025bea6f70.png)
