@@ -5,3 +5,5 @@
 [Bug Reporting Guide](https://github.com/dillbyrne/random-agent-spoofer/wiki/Bug-reporting-guide) Please follow these steps when reporting a bug
 
 [How To Contribute](https://github.com/dillbyrne/random-agent-spoofer/wiki/How-To-contribute) How to contribute and help the development of RAS (Non Technical and Very Easy)
+
+[Frequently Asked Questions](https://github.com/dillbyrne/random-agent-spoofer/wiki/Frequently-Asked-Questions)
