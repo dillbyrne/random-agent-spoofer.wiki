@@ -68,6 +68,8 @@ An example profile is
 
 * `profileID` - An id for the profile. It is used to keep track of what profiles have been excluded and to uniquely ID a profile. The profile ids do not have to be listed in order in the JSON file. They are numbered as they are added. The letters at the start indicate to which section they belong e.g W36 was the 36th profile added to the Windows section.
 
-When updating profiles eg from firefox 40 to firefox 41, generally all the existing firefox profiles are bumped up as they are the same except for one or two items. So we keep the existing profile IDs as they are in that case. Not all profiles can be updated like this and sometimes old profiles are removed. If this happens then the next time a new profile is added to that section it will use the old profiles ID as it would now be available.
-
 The full list of current profiles can be found at https://github.com/dillbyrne/random-agent-spoofer/blob/master/data/json/useragents.json
+
+The following is only relevant to contributers. 
+
+When updating profiles eg from firefox 40 to firefox 41, generally all the existing firefox profiles are bumped up as they are the same except for one or two items. So we keep the existing profile IDs as they are in that case. Not all profiles can be updated like this and sometimes old profiles are removed. If this happens then the next time a new profile is added to that section it will use the old profiles ID as it would now be available.
