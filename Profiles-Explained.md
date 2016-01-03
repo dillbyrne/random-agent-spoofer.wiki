@@ -44,11 +44,11 @@ An example profile is
 
 * `appname` - The appname string for the profile.
 
-* `platform` - The useragent string for the profile.
+* `platform` - The platform string for the profile.
 
 * `vendor` - The vendor string for the profile. It requires script injection
 
-* `vendorsub` - The useragent string for the profile. It requires script injection
+* `vendorsub` - The vendor sub string for the profile. It requires script injection
 
 * `buildID` - The buildID string for the profile, this is set to blank to prevent revealing the real buildID.
 
@@ -64,7 +64,7 @@ An example profile is
 
 * `colordepth` - This value is used to set the current colordepth for the screen. It requires script injection
 
-* `screens` - This lists all the possible screen sizes available for the profile if the screen size spoofing `Profile` option has been selected.
+* `screens` - This lists all the possible screen sizes available for the profile. If the screen size spoofing `Profile` option has been selected, then one of these screen sizes will be selected when the page is loaded
 
 * `profileID` - An id for the profile. It is used to keep track of what profiles have been excluded and to uniquely ID a profile. The profile ids do not have to be listed in order in the JSON file. They are numbered as they are added. The letters at the start indicate to which section they belong e.g W36 was the 36th profile added to the Windows section.
 
