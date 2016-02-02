@@ -28,4 +28,4 @@ The options include
 
 **Note: if you wish to disable RAS and preserve your settings use the context menu entry or the Enable RAS checkbox mentioned above. Using the default firefox Disable Button will reset your settings, so only do that if you wish to remove the addon afterwards.**
 
-The reason we use a custom disable method is so we can keep the context menu entry to quickly reenable it. This allows a user to quickly toggle the setting.
+The reason we use a custom disable method is so we can keep the context menu entry to quickly re-enable it. This allows a user to quickly toggle the setting.
