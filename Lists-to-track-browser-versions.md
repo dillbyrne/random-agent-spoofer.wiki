@@ -1,6 +1,6 @@
 * Chrome / Chromium
 
-https://apps.ubuntu.com/cat/applications/chromium-browser/
+http://packages.ubuntu.com/search?suite=default&section=all&arch=any&keywords=chromium&searchon=names
 http://googlechromereleases.blogspot.nl/search/label/Stable%20updates
 http://openports.se/www/chromium
 https://www.freshports.org/www/chromium
