@@ -8,13 +8,16 @@ https://en.wikipedia.org/wiki/Chromium_browser
 
 
 * Firefox / Iceweasel
+
 https://en.wikipedia.org/wiki/History_of_Firefox
 https://packages.debian.org/search?keywords=iceweasel&searchon=names&suite=all&section=all&sourceid=mozilla-search
 
 * Opera
+
 http://www.opera.com/blogs/desktop/
 
 * iOS 
+
 https://en.wikipedia.org/wiki/IOS_version_history#Version_history:_iPhone.2C_iPad.2C_and_iPod_Touch
 
 
