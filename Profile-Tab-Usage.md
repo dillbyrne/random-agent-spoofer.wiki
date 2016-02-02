@@ -26,3 +26,9 @@ Certain options are only visible when the are applicable. The following options 
 * `Exclude` - Profiles can be excluded from random selection by selecting a checkbox beside the desired profile. **This means that the profile will never be selected in any random mode**. Excluded profiles can still be selected specifically however.
 
 ![Profile Exclusion](https://cloud.githubusercontent.com/assets/2903711/10869331/8d30fe6e-80a4-11e5-9676-cc4b664fec5f.png)
+
+### See current random profile in use
+
+* At any time you can move your mouse over the RAS icon to get your current status and profile 
+
+![icon mouse over](https://addons.cdn.mozilla.net/user-media/previews/full/166/166830.png)
