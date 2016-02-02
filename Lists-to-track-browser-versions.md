@@ -5,6 +5,7 @@ http://googlechromereleases.blogspot.nl/search/label/Stable%20updates
 http://openports.se/www/chromium
 https://www.freshports.org/www/chromium
 https://en.wikipedia.org/wiki/Chromium_browser
+http://www.omgubuntu.co.uk/2016/01/google-chrome-linux-32-bit-discontinued
 
 
 * Firefox / Iceweasel
