@@ -1,0 +1,9 @@
+On the about:addons page there are extra options that are not as commonly used.
+
+![about addons](https://cloud.githubusercontent.com/assets/2903711/12753506/537783f0-c9bf-11e5-8de8-e7e68705697b.png)
+
+The current options are
+
+* Enable RAS , this can also be selected from the context menu
+* Show the context menu entry ? (chooses whether the context menu is enabled or not )
+* Show Notifications ? ( show or hide the profile change notifications)
