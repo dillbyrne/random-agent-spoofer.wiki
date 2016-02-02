@@ -18,6 +18,8 @@ This manual is currently being rewritten for version 0.9.5.5. Thank you for your
 
 * [Context Menu Usage](https://github.com/dillbyrne/random-agent-spoofer/wiki/Context-Menu-Usage)
 
+* [About:Addons Options](https://github.com/dillbyrne/random-agent-spoofer/wiki/Less-Common-Options-(about:addons))
+
 
 ### Other information
  
