@@ -8,4 +8,4 @@ The current options are
 * Show the context menu entry ? ( choose if the RAS context menu is enabled or not )
 * Show Notifications ? ( show or hide the profile change notifications)
 
-Note if you wish to disable RAS and preserve your settings use the context menu entry or the Enable RAS checkbox mentioned above. Using the default firefox Disable Button will reset your settings, so only do that if you wish to remove the addon afterwards.  
+**Note: if you wish to disable RAS and preserve your settings use the context menu entry or the Enable RAS checkbox mentioned above. Using the default firefox Disable Button will reset your settings, so only do that if you wish to remove the addon afterwards.**  
