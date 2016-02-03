@@ -12,6 +12,7 @@ This section allows setting the current browser profile , the random profile cha
 * `Random (Mobile)` - This will select from mobile profiles only
 * `Random X Browsers` - This will limit random selection to the OS / Platform  only. (E.g Random Windows Browsers)
 * `A specific profile` can also be selected by expanding the browser sections and clicking the desired profile.
+
 ![Specific Profile Selection](https://cloud.githubusercontent.com/assets/2903711/10869330/8d21cbd8-80a4-11e5-8654-74a25d81cb27.png)
 
 ### Random mode options
