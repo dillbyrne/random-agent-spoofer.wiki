@@ -13,6 +13,10 @@
 * https://en.wikipedia.org/wiki/History_of_Firefox
 * https://packages.debian.org/search?keywords=iceweasel&searchon=names&suite=all&section=all&sourceid=mozilla-search
 
+### SeaMonkey 
+
+* https://en.wikipedia.org/wiki/SeaMonkey#Release_history
+
 ### Opera
 
 * http://www.opera.com/blogs/desktop/
