@@ -1,6 +1,6 @@
-### Misc 
+### Misc Browsers
 
-https://user-agents.me/
+* https://user-agents.me/
 
 ### Chrome / Chromium
 
