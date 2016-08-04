@@ -1,3 +1,7 @@
+### Misc 
+
+https://user-agents.me/
+
 ### Chrome / Chromium
 
 * http://packages.ubuntu.com/search?suite=default&section=all&arch=any&keywords=chromium&searchon=names
