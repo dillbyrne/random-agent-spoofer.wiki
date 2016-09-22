@@ -16,6 +16,6 @@ A. If you start with any random option desktop, mobile or a random platform and 
 
 Q. Can you please make an android version.
 
-A. See #252
+A. https://github.com/dillbyrne/random-agent-spoofer/issues/252
  
 
