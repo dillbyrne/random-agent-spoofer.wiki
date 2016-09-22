@@ -13,5 +13,9 @@ A. No, RAS uses australis specific components which are not supported by pale mo
 Q. How do I set RAS to choose a random profile at startup only. 
 
 A. If you start with any random option desktop, mobile or a random platform and set the timer to not change periodically, it will pick a random profile each time the browser is restarted.
+
+Q. Can you please make an android version.
+
+A. See #252
  
 
