@@ -67,10 +67,11 @@ So far it has the following options. The options listed are the names to use in 
   * `authorization` - It will enable to send the Authorization Headers if you have disabled it
 
 * Javascript Options
-  * `windowName` - It will disable window.name protection on the site if you have it set otherwise
+  * `winName` - It will disable window.name protection on the site if you have it set otherwise
   * `canvas` - It will allow canvas support if you have it disabled otherwise.
   * `screen` - It will not spoof the screen and window dimensions if set
-  * `date` - It will not spoof the date and timezone offsets if set (Note Date spoofing still needs to be implemented)
+  * `plugins` - It will allow navigator.plugins array to be read if you have blocked plugins
+  * `date` - It will not spoof the date and timezone offsets if set (Note Date spoofing still needs to be reimplemented due to script injection braking in ff45)
 
 * Examples
 
@@ -82,7 +83,7 @@ So far it has the following options. The options listed are the names to use in 
 
 ```
 [
-{"url": "site1.com","options": ["canvas","xff","screen","windowName"]},
+{"url": "site1.com","options": ["canvas","xff","screen","winName"]},
 {"url": "site2.example.com","options": ["date","referer","ifnonematch","via"]},
 {"url": "subdomain.site3.com/page.html"}
 ]
